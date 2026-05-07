@@ -33,3 +33,7 @@ One of the major challenges was that all features were unnamed, requiring prepro
 
 ## Note
 Dataset files are not uploaded due to datathon usage restrictions.
+
+## Workflow Visualization
+
+![Workflow](workflow.png)
